@@ -16,7 +16,7 @@ jobs:
       pull-requests: write 
 
     steps:
-      - uses: actions/checkout@v4.2.2
-      - uses: reviewdog/action-actionlint@v1.60.0
+      - uses: actions/checkout@v7.0.1
+      - uses: reviewdog/action-actionlint@v1.85.3
         with:
           reporter: github-pr-review
